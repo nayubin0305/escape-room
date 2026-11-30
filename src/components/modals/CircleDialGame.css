@@ -1,0 +1,41 @@
+.modal.CircleDialGame .circle_dial_body {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.modal.CircleDialGame .circle_dial_svg {
+    display: block;
+    margin: 0 auto;
+}
+
+.modal.CircleDialGame .circle_dial_status {
+    color: #888;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.modal.CircleDialGame .circle_dial_status span {
+    color: #c8a060;
+    font-family: Arial, sans-serif;
+    /* font-size: 18px; */
+}
+
+.modal.CircleDialGame .circle_dial_btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.modal.CircleDialGame .circle_dial_btns .Button {
+    max-width: 130px;
+}
+
+.modal.CircleDialGame .circle_dial_confirm {
+    margin-top: 20px;
+}
+
+.modal.CircleDialGame .circle_dial_confirm .Button {
+    margin: 0 auto;
+    min-width: 200px;
+}

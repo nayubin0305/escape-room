@@ -1,0 +1,47 @@
+/* 모달 - 저작권 */
+.modal.modal_credit .modal_body{
+
+}
+.modal.modal_credit .credit_tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #2a1a1a;
+    padding-bottom: 12px;
+}
+.modal.modal_credit .credit_tab {
+    background: transparent;
+    border: 1px solid #2a1a1a;
+    color: #666;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.modal.modal_credit .credit_tab.active {
+    border-color: #c8a060;
+    color: #c8a060;
+}
+.modal.modal_credit .credit_panel { 
+    display: none;
+    overflow-y: auto;
+    max-height: 50vh;
+}
+.modal.modal_credit .credit_panel::-webkit-scrollbar{
+    width: 0;
+}
+.modal.modal_credit .credit_panel.active { display: block; }
+.modal.modal_credit .credit_text {
+    font-size: 15px;
+    color: #888;
+    line-height: 2;
+}
+.modal.modal_credit .credit_text a { color: #c8a060; }
+
+@media (max-width:780px){
+    .modal.modal_credit .credit_text{
+        font-size: 14px;
+    }
+}

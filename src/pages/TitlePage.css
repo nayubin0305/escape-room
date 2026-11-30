@@ -1,0 +1,48 @@
+.Main{}
+
+/* 
+
+  --Hahmlet: "Hahmlet", serif; 
+  --Diphylleia: "Diphylleia", serif;
+  --East: "East Sea Dokdo", sans-serif; 
+  --Melody: "Hi Melody", sans-serif; 
+*/
+/* 타이틀 */
+.Main .title_box{
+    text-align: center;
+    color: #ffffff;
+    padding: 50px 25px;
+}
+.Main .title_box .title{
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1em;
+    font-family: var(--East);
+}
+.Main .title_box p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1em;
+    font-family: var(--Diphylleia);
+    color: #888;
+}
+
+/* 버튼 리스트 */
+.Main .Button_box {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 50px 0;
+    gap: 2em;
+}
+
+@media (max-width: 780px){
+    .Main .title_box p{font-size: 14px;}
+    .Main .Button_box{
+        gap: 1em;
+    }
+}

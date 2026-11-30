@@ -1,0 +1,32 @@
+.modal.WireGame .wire_body {
+    padding: 20px;
+    text-align: center;
+}
+ 
+.modal.WireGame .wire_desc {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 16px;
+    min-height: 20px;
+    transition: color 0.3s;
+}
+ 
+.modal.WireGame .wire_svg {
+    width: 100%;
+    max-width: 320px;
+    display: block;
+    margin: 0 auto;
+}
+ 
+.modal.WireGame .wire_node {
+    cursor: pointer;
+}
+ 
+.modal.WireGame .wire_node circle {
+    transition: stroke-width 0.2s;
+}
+ 
+.modal.WireGame .wire_reset {
+    margin: 16px auto 0;
+    width: 45px;
+}

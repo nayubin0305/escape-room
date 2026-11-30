@@ -1,0 +1,59 @@
+.modal.InputGame .input_game_body {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.modal.InputGame .input_game_desc {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.modal.InputGame .input_game_boxes {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.modal.InputGame .input_game_box {
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    font-size: 32px;
+    background: #1a0e0e;
+    border: 1px solid #3a2020;
+    color: #c8a060;
+    border-radius: 4px;
+    caret-color: #c8a060;
+    font-family: var(--Hahmlet);
+    transition: border 0.3s;
+}
+
+.modal.InputGame .input_game_box:focus {
+    border-color: #851d1d;
+    outline: none;
+}
+
+.modal.InputGame .input_game_box.fail {
+    border-color: #cc5555;
+    color: #cc5555;
+}
+
+.modal.InputGame .input_game_box.clear {
+    border-color: #88cc88;
+    color: #88cc88;
+}
+
+.modal.InputGame .input_game_result {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.modal.InputGame .input_game_result.clear { color: #88cc88; }
+.modal.InputGame .input_game_result.fail  { color: #cc5555; }
+
+.modal.InputGame .input_game_confirm .Button {
+    margin: 0 auto;
+    min-width: 200px;
+}

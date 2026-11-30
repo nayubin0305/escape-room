@@ -1,0 +1,115 @@
+.modal.SymAnagramGame .sym_game_body {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.modal.SymAnagramGame .sym_display {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    /* margin-bottom: 30px; */
+
+    background: #1a1208;
+    border: 3px solid #6b5d4a;
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: inset 0 2px 10px rgba(0,0,0,0.6);
+    margin-bottom: 24px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.modal.SymAnagramGame .sym_slot {
+    width: 50px;
+    height: 50px;
+    /* border: 1px solid #3a2020;
+    background: #1a0e0e;
+    border-radius: 4px; */
+    background: #0a0805;
+    border: 2px solid #4a3a28;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #c8a060;
+    font-family: var(--Hahmlet);
+    transition: border 0.3s, color 0.3s;
+}
+
+.modal.SymAnagramGame .sym_slot.fail {
+    border-color: #cc5555;
+    color: #cc5555;
+}
+
+.modal.SymAnagramGame .sym_slot.clear {
+    border-color: #88cc88;
+    color: #88cc88;
+}
+
+.modal.SymAnagramGame .sym_btns {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.modal.SymAnagramGame .sym_btn {
+    /* width: 50px;
+    max-width: 50px;
+    font-size: 20px; */
+    font-family: var(--Hahmlet);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #5a4a3a 0%, #2a2018 70%);
+    border: 2px solid #6b5d4a;
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.15), 0 3px 6px rgba(0,0,0,0.5);
+    color: #d4b896;
+}
+
+.modal.SymAnagramGame .sym_num_btns {
+    max-width: 166px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto 20px;
+}
+
+.modal.SymAnagramGame .sym_num_btn {
+    width: 50px;
+    max-width: 50px;
+    font-size: 20px;
+    font-family: var(--Hahmlet);
+}
+
+.modal.SymAnagramGame .sym_btn.selected {
+    /* opacity: 0.3;
+    cursor: default; */
+    background: radial-gradient(circle at 35% 30%, #2a2018 0%, #1a1208 70%);
+    box-shadow: inset 0 3px 6px rgba(0,0,0,0.6);
+}
+
+.modal.SymAnagramGame .sym_result {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.modal.SymAnagramGame .sym_result.clear { color: #88cc88; }
+.modal.SymAnagramGame .sym_result.fail  { color: #cc5555; }
+
+.modal.SymAnagramGame .sym_btn_bottom .Button {
+    margin: 0 auto;
+    min-width: 120px;
+}
+
+@media (max-width: 780px) {
+    .modal.SymAnagramGame .sym_btn{
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+    }
+}

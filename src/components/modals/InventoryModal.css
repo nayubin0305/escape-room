@@ -1,0 +1,171 @@
+/* 모달창 - 인벤토리 */
+.modal_inventory .inv_weight { 
+    color: #666; 
+    font-size: 14px; 
+    text-wrap: nowrap;
+}
+.modal_inventory .modal_body { 
+    display: flex;
+    padding: 0;
+}
+.modal_inventory .inv_grid_wrap { 
+    padding: 15px; 
+    border-right: 1px solid #2a1a1a; 
+    width: 60%;
+}
+.modal_inventory .inv_grid { 
+    display: flex;  
+    flex-wrap: wrap;
+    gap: 8px; 
+    overflow-y: auto;
+    max-height: 480px;
+}
+.modal_inventory .inv_grid::-webkit-scrollbar{
+    width: 0;
+}
+.modal_inventory .inv_slot {
+    /* aspect-ratio: 1; */
+    width: calc((100% - 28px) / 4);
+    height: 0;
+    padding-bottom: calc((100% - 28px) / 4);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    position: relative;
+    transition: border-color 0.2s, background 0.2s;
+    font-size: 22px;
+    overflow: hidden;
+}
+.modal_inventory .inv_slot_inner{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal_inventory .inv_slot_inner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.modal_inventory .inv_slot:hover { border-color: rgba(148,0,0,0.6); background: rgba(148,0,0,0.1); }
+.modal_inventory .inv_slot.active { border-color: #940000; background: rgba(148,0,0,0.2); box-shadow: 0 0 8px rgba(148,0,0,0.3); }
+.modal_inventory .inv_slot.empty { cursor: default; }
+.modal_inventory .inv_slot.empty:hover { border-color: rgba(255,255,255,0.1); background: rgba(255,255,255,0.04); }
+.modal_inventory .inv_slot::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 4px;
+    background: radial-gradient(circle at 50% 50%, rgba(148,0,0,0.3) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+.modal_inventory .inv_slot:hover::before {
+    opacity: 1;
+}
+.modal_inventory .inv_slot.active::before {
+    opacity: 1;
+    background: radial-gradient(circle at 50% 50%, rgba(148,0,0,0.45) 0%, transparent 70%);
+}
+.modal_inventory .inv_badge {
+    position: absolute; bottom: 3px; right: 4px;
+    font-size: 18px; color: #888; font-family: sans-serif;
+}
+.modal_inventory .inv_detail {
+    width: 40%;
+    padding: 15px;
+    min-width: 160px;
+    display: flex; flex-direction: column; gap: 10px;
+}
+.modal_inventory .inv_detail_img {
+    width: 100%; aspect-ratio: 1;
+    background: linear-gradient(135deg, #161010, #0e0a0a);
+    border: 2px solid #2a1a1a;
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 42px;
+    position: relative;
+    cursor: pointer;
+}
+.modal_inventory .inv_detail .inv_detail_img {
+    cursor: default;
+}
+.modal_inventory .inv_detail_img::before {
+    content: '';
+    position: absolute; inset: 4px;
+    border: 1px solid #2a1a1a;
+    border-radius: 1px;
+    pointer-events: none;
+}
+.modal_inventory .inv_detail_img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.modal_inventory .inv_detail_info { flex: 1; text-align: center; }
+.modal_inventory .inv_detail_name { color: #fff; font-size: 20px; margin-bottom: 5px; }
+.modal_inventory .inv_detail_desc { 
+    color: #888; 
+    font-size: 16px; 
+    line-height: 1.6;  
+}
+.modal_inventory .inv_detail_desc::before{
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #2a1a1a;
+    margin: 15px 0;
+}
+.modal_inventory .inv_detail_use { 
+    color: #888; 
+    font-size: 14px; 
+    line-height: 1.6;  
+    display: none;
+}
+.modal_inventory .inv_detail_empty { 
+    color: #444; 
+    font-size: 16px;  
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+@media (max-width: 780px) {
+    .modal_inventory .modal_body{
+        display: block;
+    }
+    .modal_inventory .inv_grid_wrap{
+        width: 100%;
+        overflow-y: auto;
+        height: 40vh;
+    }
+    .modal_inventory .inv_grid_wrap::-webkit-scrollbar{
+        width: 0;
+    }
+    .modal_inventory .inv_slot{
+        /* width: calc((100% - 28px)/3);
+        padding-bottom: calc((100% - 28px)/3); */
+    }
+    .modal_inventory .inv_detail{
+        width: 100%;
+    }
+    .modal_inventory .inv_detail_img{
+        width: 30%;
+        margin: 0 auto;
+    }
+    .modal_inventory .inv_detail_name{
+        font-size: 16px;
+    }
+    .modal_inventory .inv_detail_desc{
+        font-size: 14px;
+    }
+}

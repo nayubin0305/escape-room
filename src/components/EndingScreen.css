@@ -1,0 +1,134 @@
+/* 공통 */
+.ending_bad_screen,
+.ending_credit_screen {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: #000;
+    color: #fff;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 배드엔딩 */
+.ending_bad_inner {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    cursor: pointer;
+}
+.ending_bad_sub {
+    font-size: 18px;
+    color: #888;
+    font-family: var(--Diphylleia);
+}
+.ending_bad_title {
+    font-size: 58px;
+    font-family: var(--East);
+}
+
+/* 크레딧 */
+.ending_credit_screen {
+    overflow: hidden;
+}
+.credit_scroll {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.credit_scroll_inner {
+    position: absolute;
+    /* bottom: 0; */
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(100vh);
+    width: 600px;
+    max-width: 90%;
+    text-align: center;
+    animation: scrollUp 60s linear forwards;
+    padding-bottom: 100vh;
+}
+@keyframes scrollUp {
+    from { transform: translateX(-50%) translateY(0); }
+    to { transform: translateX(-50%) translateY(-100%); }
+}
+.credit_line {
+    width: 100%;
+    margin: 20px 0;
+    font-size: 18px;
+    line-height: 1.8;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+.credit_line * {
+    font-family: var(--Diphylleia);
+}
+.credit_line.title *{
+    font-size: 80px;
+    font-family: var(--East);
+}
+
+.credit_speaker {
+    display: block;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 4px;
+}
+.credit_end {
+    margin-top: 60px;
+    font-size: 20px;
+    color: #888;
+}
+
+/* 건너뛰기 */
+.credit_skip {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    max-width: 100px;
+}
+
+/* 감사 메시지 */
+.ending_thanks {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    cursor: pointer;
+}
+.thanks_ending_name {
+    font-size: 58px;
+    font-family: var(--East);
+}
+.thanks_message {
+    font-size: 18px;
+    color: #888;
+    font-family: var(--Diphylleia);
+}
+
+@media (max-width:780px) {
+    .thanks_ending_name,
+    .ending_bad_title{
+        font-size: 48px;
+    }
+    .thanks_message,
+    .ending_bad_sub{
+        font-size: 14px;
+    }
+
+    .credit_line.title *{
+        font-size: 50px;
+    }
+    .credit_line{
+        font-size: 15px;
+        margin: 10px 0;
+    }
+}

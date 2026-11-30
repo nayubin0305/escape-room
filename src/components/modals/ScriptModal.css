@@ -1,0 +1,39 @@
+.modal_script .ex{
+    font-size: 14px;
+    opacity: 0.4;
+    padding-left: 15px;
+}
+.modal_script .script_log_body {
+    color: #fff;
+    font-size: 16px;
+    line-height: 2em;
+    padding: 20px 30px;
+}
+.modal_script .script_log_body .script_log_wrap{    
+    max-height: 50vh;
+    overflow-y: auto;
+}
+.modal_script .script_log_body .script_log_wrap::-webkit-scrollbar{
+    width: 0;
+}
+.modal_script .script_log_body .script_log_empty{
+    text-align: center;
+    padding: 20px 0;
+}
+.modal_script .script_log_body .script_log_scene + .script_log_scene{
+    /* padding: 10px 0; */
+    margin-top: 20px;
+}
+
+@media (max-width:780px){
+    .modal_script .ex{
+        font-size: 12px;
+        padding-left: 10px;
+    }
+    .modal_script .script_log_body{
+        font-size: 14px;
+    }
+    .modal_script .script_log_body .script_log_wrap{
+        max-height: 60vh;
+    }
+}

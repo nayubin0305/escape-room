@@ -1,0 +1,85 @@
+.modal.SymGame .sym_game_body {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.modal.SymGame .sym_display {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.modal.SymGame .sym_slot {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #3a2020;
+    background: #1a0e0e;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #c8a060;
+    font-family: var(--Hahmlet);
+    transition: border 0.3s, color 0.3s;
+}
+
+.modal.SymGame .sym_slot.fail {
+    border-color: #cc5555;
+    color: #cc5555;
+}
+
+.modal.SymGame .sym_slot.clear {
+    border-color: #88cc88;
+    color: #88cc88;
+}
+
+.modal.SymGame .sym_btns {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.modal.SymGame .sym_btn {
+    width: 50px;
+    max-width: 50px;
+    font-size: 20px;
+    font-family: var(--Hahmlet);
+}
+
+.modal.SymGame .sym_num_btns {
+    max-width: 166px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto 20px;
+}
+
+.modal.SymGame .sym_num_btn {
+    width: 50px;
+    max-width: 50px;
+    font-size: 20px;
+    font-family: var(--Hahmlet);
+}
+
+.modal.SymGame .sym_btn.selected {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.modal.SymGame .sym_result {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.modal.SymGame .sym_result.clear { color: #88cc88; }
+.modal.SymGame .sym_result.fail  { color: #cc5555; }
+
+.modal.SymGame .sym_btn_bottom .Button {
+    margin: 0 auto;
+    min-width: 120px;
+}

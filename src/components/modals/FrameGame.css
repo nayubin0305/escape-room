@@ -1,0 +1,67 @@
+.modal.FrameGame .Button.Btn_6{
+    margin-left: 10px;
+    line-height: 1.4em;
+    padding: 5px 10px;
+    box-sizing: border-box;
+    display: block;
+    font-size: 14px;
+}
+
+.modal.FrameGame .frame_game_body {
+    text-align: center;
+    padding: 20px;
+}
+
+.modal.FrameGame .slider_grid {
+    /* display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px); */
+    display: flex;
+    flex-wrap: wrap;
+    width: 360px;
+    margin: 16px auto;
+    width: fit-content;
+}
+
+.modal.FrameGame .tile {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(180deg, #851d1d 0%, #1a0e0e 100%);
+    border: 1px solid #3a2020;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #c8a060;
+    cursor: pointer;
+    transition: background 0.15s;
+    font-family: var(--Hahmlet);
+}
+
+.modal.FrameGame .tile:hover {
+    background: linear-gradient(180deg, #a02222 0%, #2a1010 100%);
+}
+
+.modal.FrameGame .tile.empty {
+    background: #0a0505;
+    border-color: #1a0a0a;
+    cursor: default;
+}
+
+.modal.FrameGame .slider_status {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.modal.FrameGame .slider_status.success {
+    color: #88cc88;
+}
+
+@media (max-width: 430px){
+    .modal.FrameGame .tile{
+        width: calc(100% / 3);
+        height: calc(100% / 3);
+    }
+}
