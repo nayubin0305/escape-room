@@ -1,0 +1,52 @@
+/* 
+font-family: "Hahmlet", serif; //기본
+font-family: "Diphylleia", serif; //스토리
+font-family: "East Sea Dokdo", sans-serif; //필기1
+font-family: "Hi Melody", sans-serif; //필기2
+font-family: "Noto Sans KR", sans-serif; // 고딕
+*/
+
+/* 판타지 */
+@font-face {
+    font-family: "jumon";
+    src: url("fonts/jumon.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* 트럼프 카드 */
+@font-face {
+    font-family: "heartDiamond";
+    src: url("fonts/HEART_to_DIAMOND_font.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* 외계인 */
+@font-face {
+    font-family: "elien";
+    src: url("fonts/Elien-pop-Regular.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* 언니1 */
+@font-face {
+    font-family: "KyoboHandwr";
+    src: url("fonts/KyoboHandwriting2025lyb.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* 언니2 */
+@font-face {
+    font-family: "Kimhwanki";
+    src: url("fonts/KCC-Kimhwanki.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
